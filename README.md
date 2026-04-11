@@ -32,18 +32,11 @@
 
 ## 📊 GitHub Stats:
 
-![Devansh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Devansh-Tech1906&show_icons=true&theme=radical&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Devansh-Tech1906&layout=compact&theme=radical&hide_border=true)
-
-## 🏆 GitHub Trophies
-
-![Devansh's Trophies](https://github-profile-trophy.vercel.app/?username=Devansh-Tech1906&theme=radical&no-frame=true&row=1&margin-w=15)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=devansh-tech1906&theme=radical&hide_border=true" alt="Devansh's Streak Stats" />
+</p>
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Devansh-Tech1906&icon=1&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
