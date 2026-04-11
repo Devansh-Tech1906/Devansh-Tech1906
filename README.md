@@ -1,24 +1,44 @@
 ## <p align="center"> About Me : </p>
 
-> 🔭 I’m currently working on myself and the self-development of my cybersecurity skills.
-> 👯 I’m looking to collaborate on open-source security tools or beginner-friendly CTF challenges.
-> 🤝 I’m looking for help with hands-on cybersecurity practice and a deeper dive into AI with cybersecurity.
-> 🌱 I’m currently learning and exploring tools like Burp Suite and Ghidra.
-> ⚡ Fun fact: When I'm not hunting for flags, I'm probably obsessing over series or watching anime.
-
+ 🔭 I’m currently working on myself and the self-development of my cybersecurity skills. <br>
+ 👯 I’m looking to collaborate on open-source security tools or beginner-friendly CTF challenges. <br>
+ 🤝 I’m looking for help with hands-on cybersecurity practice and a deeper dive into AI with cybersecurity. <br>
+ 🌱 I’m currently learning and exploring tools like Burp Suite and Ghidra. <br>
+ ⚡ Fun fact: When I'm not hunting for flags, I'm probably obsessing over series or watching anime.
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/izuke.ansh/?hl=en) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/devansh-shishodia-a1904532a/) 
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Devansh-Tech1906&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Devansh-Tech1906&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Devansh-Tech1906&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/izuke.ansh/?hl=en) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devansh-shishodia-a1904532a/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)](https://devansh-tech1906.github.io/Devansh-Shishodia/)
+
+### 💻 Tech Stack & Tools
+
+**Languages:** <br>
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+**Security & Environment:** <br>
+![Kali Linux](https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nmap](https://img.shields.io/badge/Nmap-151C3B?style=for-the-badge)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge)
+
+**Frameworks & Tools:** <br>
+![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+
+## 📊 GitHub Stats:
+
+![Devansh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Devansh-Tech1906&show_icons=true&theme=radical&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Devansh-Tech1906&layout=compact&theme=radical&hide_border=true)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Devansh-Tech1906&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+
+![Devansh's Trophies](https://github-profile-trophy.vercel.app/?username=Devansh-Tech1906&theme=radical&no-frame=true&row=1&margin-w=15)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
