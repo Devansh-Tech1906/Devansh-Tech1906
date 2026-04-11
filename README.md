@@ -1,5 +1,10 @@
-# 💫 About Me:
-👋 Hi! I'm Devansh, a CS undergrad and aspiring cybersecurity engineer.<br>I love building tools, automating tasks, and exploring security concepts through CTFs.<br><br>🔭 I’m working on: AI-assisted security tools & disaster response systems<br><br>🌱 I’m learning: Python, Linux, Networking, Web Security<br><br>🧩 Interest areas: Ethical hacking, DFIR, OSINT, Algorithms<br><br>🚀 Looking for: Internship opportunities
+## <p align="center"> About Me : </p>
+
+> 🔭 I’m currently working on myself and the self-development of my cybersecurity skills.
+> 👯 I’m looking to collaborate on open-source security tools or beginner-friendly CTF challenges.
+> 🤝 I’m looking for help with hands-on cybersecurity practice and a deeper dive into AI with cybersecurity.
+> 🌱 I’m currently learning and exploring tools like Burp Suite and Ghidra.
+> ⚡ Fun fact: When I'm not hunting for flags, I'm probably obsessing over series or watching anime.
 
 
 ## 🌐 Socials:
